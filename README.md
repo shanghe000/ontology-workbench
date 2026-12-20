@@ -56,4 +56,4 @@ go vet ./...
 go build ./cmd/workbench
 ```
 
-[贡献指南](CONTRIBUTING.md) · [安全政策](SECURITY.md) · [MIT 许可](LICENSE)
+[贡献指南](CONTRIBUTING.md) · [安全政策](SECURITY.md) · [MITNC-1.0 许可](LICENSE)
