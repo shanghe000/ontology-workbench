@@ -33,4 +33,4 @@ Open <http://127.0.0.1:8080>. Choose **On-time delivery** and open **Event dicti
 
 See [local access](docs/LOCAL_ACCESS.md) for persistent workspaces, bearer scopes, and the optional model configuration.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MITNC-1.0 license](LICENSE)
